@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T20:22:57+00:00",
+  "generatedAt": "2026-11-29T07:44:56+00:00",
   "total": 48,
   "categories": [
     "综合",
@@ -48,9 +48,9 @@
       "state": "reachable",
       "confidence": "uncertain",
       "httpStatus": 200,
-      "probeMs": 3220,
+      "probeMs": 3126,
       "error": "not_json",
-      "checkedAt": "2026-11-28T20:22:27+00:00"
+      "checkedAt": "2026-11-29T07:44:22+00:00"
     },
     {
       "id": "qist-fty",
@@ -77,9 +77,9 @@
       "state": "ok",
       "confidence": "confirmed",
       "httpStatus": 200,
-      "probeMs": 236,
+      "probeMs": 65,
       "probeSiteCount": 50,
-      "checkedAt": "2026-11-28T20:22:24+00:00"
+      "checkedAt": "2026-11-29T07:44:19+00:00"
     },
     {
       "id": "9280-kstore",
@@ -106,9 +106,9 @@
       "state": "ok",
       "confidence": "confirmed",
       "httpStatus": 200,
-      "probeMs": 600,
+      "probeMs": 821,
       "probeSiteCount": 95,
-      "checkedAt": "2026-11-28T20:22:24+00:00"
+      "checkedAt": "2026-11-29T07:44:20+00:00"
     },
     {
       "id": "github-inliang",
@@ -136,9 +136,9 @@
       "state": "ok",
       "confidence": "confirmed",
       "httpStatus": 200,
-      "probeMs": 127,
+      "probeMs": 94,
       "probeSiteCount": 126,
-      "checkedAt": "2026-11-28T20:22:24+00:00"
+      "checkedAt": "2026-11-29T07:44:19+00:00"
     },
     {
       "id": "qist-jsm",
@@ -168,9 +168,9 @@
       "state": "ok",
       "confidence": "confirmed",
       "httpStatus": 200,
-      "probeMs": 130,
+      "probeMs": 26,
       "probeSiteCount": 161,
-      "checkedAt": "2026-11-28T20:22:24+00:00"
+      "checkedAt": "2026-11-29T07:44:19+00:00"
     },
     {
       "id": "liucn-m",
@@ -197,9 +197,9 @@
       "state": "reachable",
       "confidence": "uncertain",
       "httpStatus": 200,
-      "probeMs": 244,
+      "probeMs": 184,
       "error": "not_json",
-      "checkedAt": "2026-11-28T20:22:24+00:00"
+      "checkedAt": "2026-11-29T07:44:19+00:00"
     },
     {
       "id": "tushen6-caiji",
@@ -226,9 +226,9 @@
       "state": "ok",
       "confidence": "confirmed",
       "httpStatus": 200,
-      "probeMs": 266,
+      "probeMs": 100,
       "probeSiteCount": 47,
-      "checkedAt": "2026-11-28T20:22:24+00:00"
+      "checkedAt": "2026-11-29T07:44:19+00:00"
     },
     {
       "id": "maoystv-000",
@@ -255,9 +255,9 @@
       "state": "reachable",
       "confidence": "uncertain",
       "httpStatus": 200,
-      "probeMs": 124,
+      "probeMs": 53,
       "error": "not_json",
-      "checkedAt": "2026-11-28T20:22:24+00:00"
+      "checkedAt": "2026-11-29T07:44:19+00:00"
     },
     {
       "id": "guot55-ygmax",
@@ -284,9 +284,9 @@
       "state": "ok",
       "confidence": "confirmed",
       "httpStatus": 200,
-      "probeMs": 112,
+      "probeMs": 101,
       "probeSiteCount": 77,
-      "checkedAt": "2026-11-28T20:22:24+00:00"
+      "checkedAt": "2026-11-29T07:44:19+00:00"
     },
     {
       "id": "szyyds-x",
@@ -313,9 +313,9 @@
       "state": "reachable",
       "confidence": "uncertain",
       "httpStatus": 200,
-      "probeMs": 1406,
+      "probeMs": 1302,
       "error": "not_json",
-      "checkedAt": "2026-11-28T20:22:25+00:00"
+      "checkedAt": "2026-11-29T07:44:20+00:00"
     },
     {
       "id": "qist-99188",
@@ -342,9 +342,9 @@
       "state": "ok",
       "confidence": "confirmed",
       "httpStatus": 200,
-      "probeMs": 117,
+      "probeMs": 67,
       "probeSiteCount": 64,
-      "checkedAt": "2026-11-28T20:22:24+00:00"
+      "checkedAt": "2026-11-29T07:44:19+00:00"
     },
     {
       "id": "niubihu-1",
@@ -371,9 +371,9 @@
       "state": "ok",
       "confidence": "confirmed",
       "httpStatus": 200,
-      "probeMs": 321,
+      "probeMs": 69,
       "probeSiteCount": 195,
-      "checkedAt": "2026-11-28T20:22:24+00:00"
+      "checkedAt": "2026-11-29T07:44:19+00:00"
     },
     {
       "id": "qist-9918",
@@ -400,9 +400,9 @@
       "state": "ok",
       "confidence": "confirmed",
       "httpStatus": 200,
-      "probeMs": 120,
+      "probeMs": 66,
       "probeSiteCount": 61,
-      "checkedAt": "2026-11-28T20:22:24+00:00"
+      "checkedAt": "2026-11-29T07:44:19+00:00"
     },
     {
       "id": "qist-dianshi",
@@ -429,9 +429,9 @@
       "state": "ok",
       "confidence": "confirmed",
       "httpStatus": 200,
-      "probeMs": 134,
+      "probeMs": 62,
       "probeSiteCount": 162,
-      "checkedAt": "2026-11-28T20:22:24+00:00"
+      "checkedAt": "2026-11-29T07:44:19+00:00"
     },
     {
       "id": "feimao-gif",
@@ -458,9 +458,9 @@
       "state": "reachable",
       "confidence": "uncertain",
       "httpStatus": 200,
-      "probeMs": 375,
+      "probeMs": 356,
       "error": "not_json",
-      "checkedAt": "2026-11-28T20:22:25+00:00"
+      "checkedAt": "2026-11-29T07:44:20+00:00"
     },
     {
       "id": "xhztv-xhz",
@@ -487,9 +487,9 @@
       "state": "reachable",
       "confidence": "uncertain",
       "httpStatus": 200,
-      "probeMs": 351,
+      "probeMs": 360,
       "error": "not_json",
-      "checkedAt": "2026-11-28T20:22:25+00:00"
+      "checkedAt": "2026-11-29T07:44:20+00:00"
     },
     {
       "id": "qist-0825",
@@ -516,9 +516,9 @@
       "state": "ok",
       "confidence": "confirmed",
       "httpStatus": 200,
-      "probeMs": 148,
+      "probeMs": 85,
       "probeSiteCount": 135,
-      "checkedAt": "2026-11-28T20:22:25+00:00"
+      "checkedAt": "2026-11-29T07:44:20+00:00"
     },
     {
       "id": "chitue-dongli",
@@ -545,9 +545,9 @@
       "state": "ok",
       "confidence": "confirmed",
       "httpStatus": 200,
-      "probeMs": 130,
+      "probeMs": 61,
       "probeSiteCount": 93,
-      "checkedAt": "2026-11-28T20:22:25+00:00"
+      "checkedAt": "2026-11-29T07:44:20+00:00"
     },
     {
       "id": "qist-0827",
@@ -576,9 +576,9 @@
       "state": "ok",
       "confidence": "confirmed",
       "httpStatus": 200,
-      "probeMs": 111,
+      "probeMs": 83,
       "probeSiteCount": 33,
-      "checkedAt": "2026-11-28T20:22:25+00:00"
+      "checkedAt": "2026-11-29T07:44:20+00:00"
     },
     {
       "id": "gao-0821",
@@ -605,9 +605,9 @@
       "state": "ok",
       "confidence": "confirmed",
       "httpStatus": 200,
-      "probeMs": 109,
+      "probeMs": 86,
       "probeSiteCount": 86,
-      "checkedAt": "2026-11-28T20:22:25+00:00"
+      "checkedAt": "2026-11-29T07:44:20+00:00"
     },
     {
       "id": "252035-fongmi",
@@ -634,9 +634,9 @@
       "state": "reachable",
       "confidence": "uncertain",
       "httpStatus": 200,
-      "probeMs": 645,
+      "probeMs": 727,
       "error": "not_json",
-      "checkedAt": "2026-11-28T20:22:26+00:00"
+      "checkedAt": "2026-11-29T07:44:21+00:00"
     },
     {
       "id": "qist-0821",
@@ -663,9 +663,9 @@
       "state": "ok",
       "confidence": "confirmed",
       "httpStatus": 200,
-      "probeMs": 105,
+      "probeMs": 66,
       "probeSiteCount": 86,
-      "checkedAt": "2026-11-28T20:22:25+00:00"
+      "checkedAt": "2026-11-29T07:44:20+00:00"
     },
     {
       "id": "guot55-vip2",
@@ -692,9 +692,9 @@
       "state": "reachable",
       "confidence": "uncertain",
       "httpStatus": 200,
-      "probeMs": 142,
+      "probeMs": 82,
       "error": "not_json",
-      "checkedAt": "2026-11-28T20:22:25+00:00"
+      "checkedAt": "2026-11-29T07:44:20+00:00"
     },
     {
       "id": "dxawi",
@@ -721,9 +721,9 @@
       "state": "ok",
       "confidence": "confirmed",
       "httpStatus": 200,
-      "probeMs": 101,
+      "probeMs": 56,
       "probeSiteCount": 48,
-      "checkedAt": "2026-11-28T20:22:25+00:00"
+      "checkedAt": "2026-11-29T07:44:20+00:00"
     },
     {
       "id": "fish2018-ol-all",
@@ -751,9 +751,9 @@
       "state": "ok",
       "confidence": "confirmed",
       "httpStatus": 200,
-      "probeMs": 132,
+      "probeMs": 100,
       "probeSiteCount": 24,
-      "checkedAt": "2026-11-28T20:22:25+00:00"
+      "checkedAt": "2026-11-29T07:44:20+00:00"
     },
     {
       "id": "fish2018-ol-tvbox",
@@ -781,10 +781,10 @@
       "state": "reachable",
       "confidence": "uncertain",
       "httpStatus": 200,
-      "probeMs": 156,
+      "probeMs": 82,
       "probeSiteCount": 0,
       "error": "no_sites",
-      "checkedAt": "2026-11-28T20:22:26+00:00"
+      "checkedAt": "2026-11-29T07:44:20+00:00"
     },
     {
       "id": "niubihu-tv8",
@@ -812,9 +812,9 @@
       "state": "ok",
       "confidence": "confirmed",
       "httpStatus": 200,
-      "probeMs": 114,
+      "probeMs": 53,
       "probeSiteCount": 16,
-      "checkedAt": "2026-11-28T20:22:26+00:00"
+      "checkedAt": "2026-11-29T07:44:20+00:00"
     },
     {
       "id": "noimank-muti",
@@ -844,9 +844,9 @@
       "state": "ok",
       "confidence": "confirmed",
       "httpStatus": 200,
-      "probeMs": 128,
+      "probeMs": 49,
       "probeSiteCount": 15,
-      "checkedAt": "2026-11-28T20:22:26+00:00"
+      "checkedAt": "2026-11-29T07:44:20+00:00"
     },
     {
       "id": "qist-0707",
@@ -874,9 +874,9 @@
       "state": "ok",
       "confidence": "confirmed",
       "httpStatus": 200,
-      "probeMs": 121,
+      "probeMs": 59,
       "probeSiteCount": 1,
-      "checkedAt": "2026-11-28T20:22:26+00:00"
+      "checkedAt": "2026-11-29T07:44:21+00:00"
     },
     {
       "id": "tushen6-lmw",
@@ -904,9 +904,9 @@
       "state": "ok",
       "confidence": "confirmed",
       "httpStatus": 200,
-      "probeMs": 103,
+      "probeMs": 51,
       "probeSiteCount": 16,
-      "checkedAt": "2026-11-28T20:22:26+00:00"
+      "checkedAt": "2026-11-29T07:44:21+00:00"
     },
     {
       "id": "xhztv-dc",
@@ -934,9 +934,9 @@
       "state": "reachable",
       "confidence": "uncertain",
       "httpStatus": 200,
-      "probeMs": 178,
+      "probeMs": 145,
       "error": "not_json",
-      "checkedAt": "2026-11-28T20:22:26+00:00"
+      "checkedAt": "2026-11-29T07:44:21+00:00"
     },
     {
       "id": "xhztv-dc-txt",
@@ -964,9 +964,9 @@
       "state": "reachable",
       "confidence": "uncertain",
       "httpStatus": 200,
-      "probeMs": 161,
+      "probeMs": 128,
       "error": "not_json",
-      "checkedAt": "2026-11-28T20:22:26+00:00"
+      "checkedAt": "2026-11-29T07:44:21+00:00"
     },
     {
       "id": "xmbjm-dc",
@@ -994,9 +994,9 @@
       "state": "reachable",
       "confidence": "uncertain",
       "httpStatus": 200,
-      "probeMs": 361,
+      "probeMs": 280,
       "error": "not_json",
-      "checkedAt": "2026-11-28T20:22:26+00:00"
+      "checkedAt": "2026-11-29T07:44:21+00:00"
     },
     {
       "id": "hccx-tvbox",
@@ -1023,9 +1023,9 @@
       "state": "reachable",
       "confidence": "uncertain",
       "httpStatus": 200,
-      "probeMs": 119,
+      "probeMs": 93,
       "error": "not_json",
-      "checkedAt": "2026-11-28T20:22:26+00:00"
+      "checkedAt": "2026-11-29T07:44:21+00:00"
     },
     {
       "id": "ufuzi-duanju",
@@ -1052,9 +1052,9 @@
       "state": "untestable",
       "confidence": "uncertain",
       "httpStatus": null,
-      "probeMs": 16238,
+      "probeMs": 19803,
       "error": "timeout",
-      "checkedAt": "2026-11-28T20:22:57+00:00"
+      "checkedAt": "2026-11-29T07:44:56+00:00"
     },
     {
       "id": "qist-367",
@@ -1081,9 +1081,9 @@
       "state": "ok",
       "confidence": "confirmed",
       "httpStatus": 200,
-      "probeMs": 195,
+      "probeMs": 87,
       "probeSiteCount": 106,
-      "checkedAt": "2026-11-28T20:22:26+00:00"
+      "checkedAt": "2026-11-29T07:44:21+00:00"
     },
     {
       "id": "qist-xyq",
@@ -1112,9 +1112,9 @@
       "state": "reachable",
       "confidence": "uncertain",
       "httpStatus": 200,
-      "probeMs": 118,
+      "probeMs": 56,
       "error": "not_json",
-      "checkedAt": "2026-11-28T20:22:26+00:00"
+      "checkedAt": "2026-11-29T07:44:21+00:00"
     },
     {
       "id": "2hacc-oktv",
@@ -1143,9 +1143,9 @@
       "state": "ok",
       "confidence": "confirmed",
       "httpStatus": 200,
-      "probeMs": 108,
+      "probeMs": 61,
       "probeSiteCount": 41,
-      "checkedAt": "2026-11-28T20:22:26+00:00"
+      "checkedAt": "2026-11-29T07:44:21+00:00"
     },
     {
       "id": "xyq-tvbox",
@@ -1172,9 +1172,9 @@
       "state": "reachable",
       "confidence": "uncertain",
       "httpStatus": 200,
-      "probeMs": 109,
+      "probeMs": 49,
       "error": "not_json",
-      "checkedAt": "2026-11-28T20:22:26+00:00"
+      "checkedAt": "2026-11-29T07:44:21+00:00"
     },
     {
       "id": "gao-0826",
@@ -1201,9 +1201,9 @@
       "state": "ok",
       "confidence": "confirmed",
       "httpStatus": 200,
-      "probeMs": 103,
+      "probeMs": 72,
       "probeSiteCount": 51,
-      "checkedAt": "2026-11-28T20:22:26+00:00"
+      "checkedAt": "2026-11-29T07:44:21+00:00"
     },
     {
       "id": "tushen6-tvbox",
@@ -1230,9 +1230,9 @@
       "state": "reachable",
       "confidence": "uncertain",
       "httpStatus": 200,
-      "probeMs": 109,
+      "probeMs": 54,
       "error": "not_json",
-      "checkedAt": "2026-11-28T20:22:26+00:00"
+      "checkedAt": "2026-11-29T07:44:21+00:00"
     },
     {
       "id": "jundie-top98",
@@ -1259,9 +1259,9 @@
       "state": "ok",
       "confidence": "confirmed",
       "httpStatus": 200,
-      "probeMs": 986,
+      "probeMs": 1080,
       "probeSiteCount": 24,
-      "checkedAt": "2026-11-28T20:22:27+00:00"
+      "checkedAt": "2026-11-29T07:44:22+00:00"
     },
     {
       "id": "qist-js",
@@ -1290,9 +1290,9 @@
       "state": "ok",
       "confidence": "confirmed",
       "httpStatus": 200,
-      "probeMs": 176,
+      "probeMs": 66,
       "probeSiteCount": 298,
-      "checkedAt": "2026-11-28T20:22:27+00:00"
+      "checkedAt": "2026-11-29T07:44:21+00:00"
     },
     {
       "id": "lushunming",
@@ -1319,9 +1319,9 @@
       "state": "ok",
       "confidence": "confirmed",
       "httpStatus": 200,
-      "probeMs": 2330,
+      "probeMs": 3032,
       "probeSiteCount": 45,
-      "checkedAt": "2026-11-28T20:22:29+00:00"
+      "checkedAt": "2026-11-29T07:44:24+00:00"
     },
     {
       "id": "yingm-dm",
@@ -1348,9 +1348,9 @@
       "state": "ok",
       "confidence": "confirmed",
       "httpStatus": 200,
-      "probeMs": 753,
+      "probeMs": 829,
       "probeSiteCount": 27,
-      "checkedAt": "2026-11-28T20:22:27+00:00"
+      "checkedAt": "2026-11-29T07:44:23+00:00"
     },
     {
       "id": "9763-aowu",
@@ -1377,9 +1377,9 @@
       "state": "ok",
       "confidence": "confirmed",
       "httpStatus": 200,
-      "probeMs": 611,
+      "probeMs": 794,
       "probeSiteCount": 84,
-      "checkedAt": "2026-11-28T20:22:28+00:00"
+      "checkedAt": "2026-11-29T07:44:23+00:00"
     },
     {
       "id": "qist-0826",
@@ -1406,9 +1406,9 @@
       "state": "ok",
       "confidence": "confirmed",
       "httpStatus": 200,
-      "probeMs": 101,
+      "probeMs": 72,
       "probeSiteCount": 54,
-      "checkedAt": "2026-11-28T20:22:28+00:00"
+      "checkedAt": "2026-11-29T07:44:23+00:00"
     },
     {
       "id": "fty-art",
@@ -1432,15 +1432,15 @@
       "innerUrls": 0,
       "mirrors": [],
       "source": "www.饭太硬.art",
-      "state": "reachable",
-      "confidence": "uncertain",
-      "httpStatus": 200,
-      "probeMs": 2491,
-      "error": "not_json",
-      "checkedAt": "2026-11-28T20:22:30+00:00"
+      "state": "fail",
+      "confidence": "dead",
+      "httpStatus": 404,
+      "probeMs": 1533,
+      "error": "http_404",
+      "checkedAt": "2026-11-29T07:44:24+00:00"
     }
   ],
-  "contentHash": "871098d9f066",
+  "contentHash": "475e30541b70",
   "schema": 3,
   "sourceContentHash": "d3267580564487e0"
 }
